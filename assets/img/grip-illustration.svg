@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrazione di una mano che afferra un bilanciere con disco">
+  <!-- weight plate, solid -->
+  <circle cx="330" cy="200" r="98" fill="#0A1826"/>
+  <circle cx="330" cy="200" r="98" fill="none" stroke="#C6E135" stroke-width="3"/>
+  <circle cx="330" cy="200" r="70" fill="none" stroke="#C6E135" stroke-width="2" stroke-opacity="0.6"/>
+  <circle cx="330" cy="200" r="16" fill="#C6E135"/>
+
+  <!-- barbell shaft -->
+  <rect x="0" y="192" width="215" height="16" rx="8" fill="#C6E135" fill-opacity="0.9"/>
+  <!-- knurling texture -->
+  <g stroke="#0A1826" stroke-width="2" stroke-opacity="0.5">
+    <line x1="55" y1="192" x2="55" y2="208"/>
+    <line x1="65" y1="192" x2="65" y2="208"/>
+    <line x1="75" y1="192" x2="75" y2="208"/>
+    <line x1="85" y1="192" x2="85" y2="208"/>
+    <line x1="95" y1="192" x2="95" y2="208"/>
+    <line x1="105" y1="192" x2="105" y2="208"/>
+  </g>
+
+  <!-- forearm -->
+  <path d="M0 150 L70 165 L64 235 L0 250 Z" fill="#0F2438"/>
+
+  <!-- hand, solid fill, wrapped over the bar -->
+  <path d="M60 158
+           C 100 150, 150 152, 168 172
+           C 178 184, 178 202, 166 214
+           C 152 228, 118 232, 88 226
+           C 66 221, 52 208, 50 190
+           C 49 176, 52 164, 60 158 Z"
+        fill="#F2C879"/>
+
+  <!-- fingers wrapping over the top of the bar, darker for definition -->
+  <path d="M78 168 C 76 182, 78 196, 90 202" fill="none" stroke="#0A1826" stroke-width="3" stroke-linecap="round" stroke-opacity="0.35"/>
+  <path d="M100 166 C 98 182, 100 198, 112 204" fill="none" stroke="#0A1826" stroke-width="3" stroke-linecap="round" stroke-opacity="0.35"/>
+  <path d="M122 168 C 120 182, 122 196, 134 202" fill="none" stroke="#0A1826" stroke-width="3" stroke-linecap="round" stroke-opacity="0.35"/>
+  <path d="M144 172 C 142 184, 144 196, 154 202" fill="none" stroke="#0A1826" stroke-width="3" stroke-linecap="round" stroke-opacity="0.35"/>
+
+  <!-- thumb wrapping underneath -->
+  <path d="M58 200 C 66 214, 82 222, 98 222" fill="none" stroke="#0A1826" stroke-width="4" stroke-linecap="round" stroke-opacity="0.4"/>
+</svg>

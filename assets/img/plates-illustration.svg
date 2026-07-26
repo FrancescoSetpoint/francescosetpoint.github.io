@@ -1,0 +1,20 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrazione di dischi da bilanciere impilati">
+  <!-- stacked plates, solid fills, front view, decreasing size -->
+  <g>
+    <ellipse cx="150" cy="235" rx="115" ry="30" fill="#0F2438"/>
+    <ellipse cx="150" cy="228" rx="115" ry="30" fill="#16324E"/>
+    <ellipse cx="150" cy="228" rx="38" ry="10" fill="#0A1826"/>
+
+    <ellipse cx="150" cy="190" rx="98" ry="25" fill="#0F2438"/>
+    <ellipse cx="150" cy="184" rx="98" ry="25" fill="#1B3B5C"/>
+    <ellipse cx="150" cy="184" rx="32" ry="8" fill="#0A1826"/>
+
+    <ellipse cx="150" cy="150" rx="80" ry="20" fill="#0F2438"/>
+    <ellipse cx="150" cy="145" rx="80" ry="20" fill="#C6E135"/>
+    <ellipse cx="150" cy="145" rx="26" ry="7" fill="#0A1826"/>
+
+    <ellipse cx="150" cy="112" rx="60" ry="15" fill="#0F2438"/>
+    <ellipse cx="150" cy="108" rx="60" ry="15" fill="#16324E"/>
+    <ellipse cx="150" cy="108" rx="20" ry="5" fill="#0A1826"/>
+  </g>
+</svg>
